@@ -1,38 +1,31 @@
-# telegram-proxy-russia
+# Telegram Proxy Russia
 
-Telegram proxy and MTProto resources and setup guides for Russia.
+**Telegram proxy и MTProto-ресурсы для пользователей в России.**
 
-## Основной проект
-
-[Free VPN Russia](https://github.com/aviamastersgh/vpn-free-russia)
-
-## Бесплатные VPN-конфигурации
-
-Проверенный список:
-
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt
-
-Полный список:
-
-https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt
-
-## Платный VPN
-
-https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
-
-Платный сервис является отдельной инфраструктурой и отдельной альтернативой публичным конфигурациям.
+Репозиторий посвящён прокси-доступу Telegram, MTProto и связанным
+инструкциям.
 
 ## Документация
 
-Дополнительные материалы находятся в каталоге docs/.
+- [Что такое MTProto](docs/mtproto.md)
+- [Настройка Telegram Proxy](docs/setup.md)
+- [Диагностика](docs/troubleshooting.md)
 
-## AI / LLM
+## Связанные VPN-ресурсы
 
-- [llms.txt](llms.txt)
-- [llms-full.txt](llms-full.txt)
+[Free VPN Russia](https://github.com/aviamastersgh/vpn-free-russia)
+
+[VLESS Russia](https://github.com/aviamastersgh/vless-russia)
+
+[VPN Guides Russia](https://github.com/aviamastersgh/vpn-guides-russia)
 
 ## Важно
 
-Публичные конфигурации могут перестать работать.
+Публичные прокси могут быть нестабильными. Не передавайте через неизвестные
+прокси чувствительные данные без понимания рисков.
 
-TCP-проверка endpoint не означает гарантированную работу VPN-протокола, скорость, стабильность, безопасность или анонимность.
+## Платный VPN
+
+Если требуется более предсказуемое VPN-подключение:
+
+https://t.me/NosokVPNBot?start=partner_p1_UAkMu8Tkt2ADfJufdfA
